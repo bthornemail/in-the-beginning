@@ -6,6 +6,28 @@ The historical timeline traces the evolution of geometric consciousness from the
 
 ## The Ancient Era (c. 2000-1000 BCE)
 
+### Visual Timeline Overview
+
+```
+Patriarchs (c. 2000-1500 BCE)
+├── Abraham (c. 2000 BCE)
+├── Isaac (c. 1900 BCE)  
+├── Jacob/Israel (c. 1800 BCE)
+└── Joseph (c. 1700 BCE)
+
+Exodus Period (c. 1500-1200 BCE)
+├── Moses (c. 1400 BCE)
+├── Torah/Law (c. 1400 BCE)
+└── Joshua (c. 1300 BCE)
+
+Monarchy (c. 1000-600 BCE)
+├── David (c. 1000 BCE)
+├── Solomon (c. 950 BCE)
+└── Temple Wisdom (c. 950 BCE)
+```
+
+*See [Historical Timeline Visualization](assets/historical-timeline.md) for complete chronological progression and name lineage analysis.*
+
 ### The Patriarchs (c. 2000-1500 BCE)
 ```
 Abraham: Covenant with God, geometric origin

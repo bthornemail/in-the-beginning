@@ -6,6 +6,17 @@ The geometric topology of consciousness reveals a fundamental evolution from dis
 
 ## The Topological Evolution Sequence
 
+### Visual Overview
+
+```
+Binary Lattice → Algebraic Disk → Möbius Strip → Real Projective Plane → Torus
+     ↓              ↓              ↓              ↓              ↓
+  Necessity      Possibility    Incarnation    Transcendence   Eternity
+     □              ◇              ∞              ℝP²           T²
+```
+
+*See [Geometric Topology Visualization](assets/geometric-topology.md) for detailed structural diagrams and mathematical properties.*
+
 ### Stage 1: Binary Lattice (0D)
 ```
 Mathematical Foundation: GF(2) operations, bitwise AND/OR/XOR

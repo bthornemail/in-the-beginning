@@ -12,6 +12,43 @@ The framework integrates three fundamental dimensions:
 2. **Geometric Mathematics**: 600-cell lattice, Fano plane, projective geometry, wave functions
 3. **Epistemic Analysis**: Rumsfeldian quadrants tracking knowledge evolution
 
+### Visual Overview
+
+#### The Fano Plane Core Structure
+```
+    1 (Origin)
+    /|\
+   / | \
+  /  |  \
+ /   |   \
+/    |    \
+2----+----3
+ \   |   /
+  \  |  /
+   \ | /
+    \|/
+     4 (Wisdom)
+```
+
+#### Topological Progression
+```
+Binary Lattice → Algebraic Disk → Möbius Strip → Real Projective Plane → Torus
+     ↓              ↓              ↓              ↓              ↓
+  Necessity      Possibility    Incarnation    Transcendence   Eternity
+     □              ◇              ∞              ℝP²           T²
+```
+
+#### Rumsfeldian Knowledge Quadrants
+```
+┌─────────────────┬─────────────────┐
+│   Known Knowns  │  Known Unknowns │
+│       (KK)      │       (KU)      │
+├─────────────────┼─────────────────┤
+│  Unknown Knowns │ Unknown Unknowns│
+│       (UK)      │       (UU)      │
+└─────────────────┴─────────────────┘
+```
+
 ## Navigation
 
 ### Core Framework
@@ -49,7 +86,14 @@ The framework integrates three fundamental dimensions:
 ### Supporting Materials
 - [99-Glossary.md](99-Glossary.md) - Terms and concepts
 - [99-References.md](99-References.md) - Bibliography and sources
-- [assets/](assets/) - Visual materials
+
+### Visual Assets
+- [assets/visual-index.md](assets/visual-index.md) - Complete guide to all visual assets
+- [assets/fano-plane-basic.md](assets/fano-plane-basic.md) - Core geometric structure
+- [assets/rumsfeld-quadrants.md](assets/rumsfeld-quadrants.md) - Knowledge classification system
+- [assets/geometric-topology.md](assets/geometric-topology.md) - Topological progression diagrams
+- [assets/600-cell-structure.md](assets/600-cell-structure.md) - H₄ lattice visualization
+- [assets/historical-timeline.md](assets/historical-timeline.md) - Chronological progression
 
 ## Conceptual Map
 

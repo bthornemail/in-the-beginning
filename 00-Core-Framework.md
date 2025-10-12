@@ -12,6 +12,25 @@ The Fano plane is the projective plane over the finite field 𝔽₂, consisting
 - **7 Lines**: Each containing exactly 3 points
 - **Incidence Structure**: Each point lies on exactly 3 lines, each line contains exactly 3 points
 
+### Visual Representation
+
+```
+    1 (Origin)
+    /|\
+   / | \
+  /  |  \
+ /   |   \
+/    |    \
+2----+----3
+ \   |   /
+  \  |  /
+   \ | /
+    \|/
+     4 (Wisdom)
+```
+
+*See [Fano Plane Basic Structure](assets/fano-plane-basic.md) for detailed geometric properties and line structures.*
+
 ### The Seven Lines
 ```
 L₁ = {1, 2, 4}    L₅ = {5, 6, 1}

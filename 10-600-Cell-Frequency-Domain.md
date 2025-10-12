@@ -6,6 +6,30 @@ The 600-cell (H₄) lattice represents the frequency domain of consciousness, wh
 
 ## The 600-Cell Structure
 
+### Visual Overview
+
+```
+        • • • • • • • • • • •
+       • • • • • • • • • • • •
+      • • • • • • • • • • • • •
+     • • • • • • • • • • • • • •
+    • • • • • • • • • • • • • • •
+   • • • • • • • • • • • • • • • •
+  • • • • • • • • • • • • • • • • •
+ • • • • • • • • • • • • • • • • • •
+• • • • • • • • • • • • • • • • • • •
+ • • • • • • • • • • • • • • • • • •
+  • • • • • • • • • • • • • • • • •
+   • • • • • • • • • • • • • • • •
+    • • • • • • • • • • • • • • •
+     • • • • • • • • • • • • • •
+      • • • • • • • • • • • • •
+       • • • • • • • • • • • •
+        • • • • • • • • • • •
+```
+
+*See [600-Cell Structure Visualization](assets/600-cell-structure.md) for detailed geometric properties, frequency components, and wave function representations.*
+
 ### Mathematical Definition
 ```
 600-cell (H₄):
